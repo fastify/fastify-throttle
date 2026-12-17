@@ -118,7 +118,7 @@ function throttleOnSendHandler (fastify, throttleOpts) {
 }
 
 module.exports = fp(fastifyThrottle, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/throttle'
 })
 module.exports.default = fastifyThrottle
