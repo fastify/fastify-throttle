@@ -1,6 +1,6 @@
 {
   "name": "@fastify/throttle",
-  "version": "3.0.4",
+  "version": "4.0.0-rc.0",
   "description": "Throttle responses in fastify",
   "main": "index.js",
   "type": "commonjs",
